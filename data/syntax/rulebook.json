@@ -1,0 +1,39 @@
+{
+  "labels": [
+    "主谓",
+    "介宾",
+    "定中",
+    "状中",
+    "连谓",
+    "述宾",
+    "述补"
+  ],
+  "rules": {
+    "主谓": [
+      "IP/FRAG-level constituent with an explicit subject-marked phrase (NP/DP/QP/IP-SBJ) followed by a predicate projection such as VP, ADJP, or a predicative nominal.",
+      "Predicative constructions with PRD-marked complements are treated as subject--predicate only when the subject-predicate relation is local."
+    ],
+    "介宾": [
+      "PP headed by a preposition tag P with a following nominal or clausal complement (NP/DP/QP/LCP/IP/CP)."
+    ],
+    "定中": [
+      "Nominal phrase in which a modifier phrase (DNP/ADJP/CP/NP/QP/DP) precedes a nominal head, including DEG/DEC-mediated modification.",
+      "Exclude coordination and flat name/list structures when the modifier--head relation is not locally recoverable."
+    ],
+    "状中": [
+      "Predicate phrase in which an adverbial, PP, or temporal/localizer modifier precedes a verbal/adjectival head.",
+      "Typical cues include ADVP + VP/ADJP and PP/LCP-TMP + VP."
+    ],
+    "连谓": [
+      "VP containing consecutive verbal projections that encode an event chain, such as VP + VP or VV + VP.",
+      "Exclude coordination and result/state complements."
+    ],
+    "述宾": [
+      "VP headed by a verb with a following object-marked nominal/clausal complement, such as NP-OBJ, DP-OBJ, QP-OBJ, IP-OBJ, or CP-OBJ.",
+      "Exclude complement structures and serial-verb chains."
+    ],
+    "述补": [
+      "VP headed by a verb with a following complement/result/extent phrase, including QP/NP/LCP-EXT, ADJP/VP-PRD, or verbal complement tags such as VRD, VPT, and VCP."
+    ]
+  }
+}
